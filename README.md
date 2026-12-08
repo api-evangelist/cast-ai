@@ -196,7 +196,6 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://cast.ai/)
 - [Documentation](https://docs.cast.ai/docs/)
 - [Getting started](https://docs.cast.ai/docs/getting-started)
-- [API reference](https://docs.cast.ai/reference)
 - [Pricing](https://cast.ai/pricing/)
 - [Changelog](https://docs.cast.ai/changelog)
 - [Blog](https://cast.ai/blog/)
