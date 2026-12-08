@@ -106,7 +106,7 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Cast Ai Agentic Access](https://apis.io/agentic-access/cast-ai/cast-ai-agentic-access/)
+- [CAST AI Agentic Access](https://apis.io/agentic-access/cast-ai/cast-ai-agentic-access/)
 
 #### JSON Schema (6)
 
@@ -156,36 +156,38 @@ Postman and Open Collection request collections.
 - [CAST AI Kubernetes Cost Optimization AI Enabler Hibernation Schedules API](https://apis.io/collections/cast-ai/postman-cast-ai-hibernation-schedules-api/)
 - …and 10 more published on APIs.io
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [CAST AI — jsonschema rules](https://apis.io/rules/cast-ai/cast-ai-jsonschema-spectral-rules/)
+- [CAST AI API Rules](https://apis.io/rules/cast-ai/cast-ai-rules/)
 
-#### Security (2)
+#### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Cast Ai Authentication](https://apis.io/security/cast-ai/cast-ai-authentication/)
-- [Cast Ai Domain Security](https://apis.io/security/cast-ai/cast-ai-domain-security/)
+- [CAST AI Authentication](https://apis.io/security/cast-ai/cast-ai-authentication/)
+- [CAST AI Domain Security](https://apis.io/security/cast-ai/cast-ai-domain-security/)
+- [CAST AI Trust Center](https://apis.io/security/cast-ai/cast-ai-trust-center/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Cast Ai Plans Pricing](https://apis.io/plans/cast-ai/cast-ai-plans-pricing/)
+- [CAST AI Plans Pricing](https://apis.io/plans/cast-ai/cast-ai-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Cast Ai Rate Limits](https://apis.io/rate-limits/cast-ai/cast-ai-rate-limits/)
+- [CAST AI Rate Limits](https://apis.io/rate-limits/cast-ai/cast-ai-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Cast Ai Finops](https://apis.io/finops/cast-ai/cast-ai-finops/)
+- [CAST AI Finops](https://apis.io/finops/cast-ai/cast-ai-finops/)
 
 ## Where to find this API
 
@@ -194,28 +196,29 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://cast.ai/)
 - [Documentation](https://docs.cast.ai/docs/)
 - [Getting started](https://docs.cast.ai/docs/getting-started)
+- [API reference](https://docs.cast.ai/reference)
 - [Pricing](https://cast.ai/pricing/)
-- [Support](https://cast.ai/support/)
 - [Changelog](https://docs.cast.ai/changelog)
 - [Blog](https://cast.ai/blog/)
+- [Compliance](https://trust.cast.ai/)
 - [Terms of service](https://cast.ai/terms-of-service/)
 - [Privacy policy](https://cast.ai/privacy-policy/)
 - [Status](https://status.cast.ai/)
 
 ## API Evangelist rating
 
-**Kin Score 45.0** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 50.5** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 75.0 |
-| Contract quality | 61.1 |
+| Contract quality | 68.5 |
 | Contract governance | 9.8 |
-| Operational transparency | 47.4 |
-| Developer ergonomics | 20.2 |
-| Access clarity | 39.5 |
+| Operational transparency | 54.8 |
+| Developer ergonomics | 36.9 |
+| Access clarity | 36.2 |
 
-**Agent readiness 30.5** — agent-ready
+**Agent readiness 35.3** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -225,7 +228,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | verified |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | — |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
@@ -240,6 +243,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
 
